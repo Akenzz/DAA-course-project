@@ -1,0 +1,117 @@
+.console-output {
+    overflow: hidden;
+}
+
+.console-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+
+.console-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.console-title .icon-md {
+    color: #71717a;
+}
+
+.console-title h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #a1a1aa;
+    margin: 0;
+}
+
+.expand-btn {
+    padding: 4px;
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.expand-btn:hover {
+    background: #27272a;
+}
+
+.expand-btn .icon-md {
+    color: #71717a;
+}
+
+.console-content {
+    background: #09090b;
+    border-radius: 8px;
+    border: 1px solid #27272a;
+    overflow: hidden;
+}
+
+.console-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: rgba(24, 24, 27, 0.5);
+    border-bottom: 1px solid #27272a;
+}
+
+.console-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.dot.red {
+    background: #ef4444;
+}
+
+.dot.yellow {
+    background: #eab308;
+}
+
+.dot.green {
+    background: #22c55e;
+}
+
+.console-label {
+    font-size: 12px;
+    color: #52525b;
+    margin-left: 8px;
+}
+
+.console-text {
+    padding: 16px;
+    font-size: 14px;
+    color: #4ade80;
+    font-family: 'Cascadia Code', 'Courier New', monospace;
+    overflow-x: auto;
+    margin: 0;
+}
+
+.console-line {
+    transition: background 0.2s;
+}
+
+.console-line:hover {
+    background: rgba(24, 24, 27, 0.5);
+}
+
+.line-number {
+    color: #3f3f46;
+    user-select: none;
+    margin-right: 16px;
+}
+
+.line-content {
+    color: #4ade80;
+}
