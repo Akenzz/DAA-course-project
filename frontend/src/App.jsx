@@ -7,6 +7,8 @@ import ConsoleOutput from './components/ConsoleOutput';
 import { Navigation, Loader2 } from 'lucide-react';
 import './App.css';
 
+const API_URL = import.meta.env.VITE_API_URL;
+
 function App() {
     const [userLocation, setUserLocation] = useState({ latitude: '', longitude: '' });
     const [cabs, setCabs] = useState([{ id: 1, latitude: '', longitude: '' }]);
@@ -82,7 +84,7 @@ function App() {
         setResult(null);
 
         try {
-            const response = await fetch('http://localhost:5000/api/find-nearest-cab', {
+            const response = await fetch(`${API_URL}/api/find-nearest-cab`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -156,7 +158,7 @@ function App() {
         setResult(null);
 
         try {
-            const response = await fetch('http://localhost:5000/api/find-nearest-cab', {
+            const response = await fetch(`${API_URL}/api/find-nearest-cab`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
